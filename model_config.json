@@ -1,0 +1,36 @@
+{
+    "model_name": "Voting Classifier (Original)",
+    "threshold": 0.30000000000000004,
+    "feature_names": [
+        "age",
+        "gender",
+        "pulse_rate",
+        "systolic_bp",
+        "diastolic_bp",
+        "glucose",
+        "height",
+        "weight",
+        "bmi",
+        "family_diabetes",
+        "hypertensive",
+        "family_hypertension",
+        "cardiovascular_disease",
+        "stroke",
+        "pulse_pressure",
+        "mean_arterial_pressure"
+    ],
+    "selected_features": [
+        "age",
+        "pulse_rate",
+        "systolic_bp",
+        "diastolic_bp",
+        "glucose",
+        "weight",
+        "bmi",
+        "hypertensive",
+        "cardiovascular_disease",
+        "stroke",
+        "pulse_pressure",
+        "mean_arterial_pressure"
+    ]
+}
